@@ -1,19 +1,19 @@
 {
-    "version": "0.2.5",
+    "version": "0.2.6",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/MiFaZhan/jms-client/releases/download/v0.2.5/jms-client_0.2.5_windows_amd64.zip",
+            "url": "https://github.com/MiFaZhan/jms-client/releases/download/v0.2.6/jms-client_0.2.6_windows_amd64.zip",
             "bin": [
                 "jms.exe"
             ],
-            "hash": "68b4019545f5505890302ceb5cad5149bdd89ba40b86d3b3a536bd89ca97e1eb"
+            "hash": "ab690e11eccb18a190642883ae57ea40e46680c076ea8409324b39c388ff9b77"
         },
         "arm64": {
-            "url": "https://github.com/MiFaZhan/jms-client/releases/download/v0.2.5/jms-client_0.2.5_windows_arm64.zip",
+            "url": "https://github.com/MiFaZhan/jms-client/releases/download/v0.2.6/jms-client_0.2.6_windows_arm64.zip",
             "bin": [
                 "jms.exe"
             ],
-            "hash": "7dfccfb891df8082dc6ea6f4427b21322ffe43c939890f5391ea5e37e8123a7f"
+            "hash": "c166ebae560acfed8f16962e044795849453eb7f88dc0d7a2e0074e5362f7436"
         }
     },
     "homepage": "https://github.com/MiFaZhan/jms-client",
